@@ -1,0 +1,23 @@
+# --- Telegram Bot ---
+aiogram>=3.4.1
+aiohttp>=3.9.3
+
+# --- API Backend ---
+fastapi>=0.109.2
+uvicorn[standard]>=0.27.1
+pydantic>=2.6.1
+
+# --- AI Integration ---
+openai>=1.12.0
+
+# --- Database ---
+sqlalchemy>=2.0.27
+psycopg2-binary>=2.9.9 # PostgreSQL driver
+
+# --- OCR Processing ---
+pytesseract>=0.3.10
+Pillow>=10.2.0
+python-multipart>=0.0.9 # Required for FastAPI File uploads
+
+# --- Environment Management ---
+python-dotenv>=1.0.1
